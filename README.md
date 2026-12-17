@@ -1,5 +1,5 @@
 <h1 align="center">Ola 👋, Eu sou Natanael Moura Junior</h1>
-<h3 align="center">Sou professor da UFRJ/Coppe e trabalho com Inteligência Artificial e Ciência de Dados</h3>
+<h3 align="center">Sou professor da Escola Politécnica da UFRJ e do Programa de Engenharia Elétrica da Coppe e trabalho com Inteligência Artificial/Computacional e Ciência de Dados</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=natmourajr&label=Profile%20views&color=0e75b6&style=flat" alt="natmourajr" /> </p>
 
