@@ -1,9 +1,18 @@
-<h1 align="center">Ola 👋, Eu sou Natanael Moura Junior</h1>
-<h3 align="center">Sou professor da Escola Politécnica da UFRJ e do Programa de Engenharia Elétrica da Coppe e trabalho com Inteligência Artificial/Computacional e Ciência de Dados</h3>
+<h1 align="center">Ola 👋, eu sou Natanael Moura Junior ou natmourajr.</h1>
+<h3 align="center">Sou professor da Engenheira Eletrônica e de Computação na Escola Politécnica da UFRJ e da Área de Inteligência Computacional no Programa de Engenharia Elétrica da Coppe e trabalho com Inteligência Artificial/Computacional e Ciência de Dados. Tenho desenvolvido projetos em Processamento de Sinais, Inteligência Artificial e Ciência de Dados desde 2006 e este é meu GitHub</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=natmourajr&label=Profile%20views&color=0e75b6&style=flat" alt="natmourajr" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=natmourajr&label=Profile%20views&color=0e75b6&style=flat" alt="natmourajr" />  </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=natmourajr" alt="natmourajr" /></a> </p>
+
+
+<p align="left"> <img src="https://trophy.ryglcloud.net/?username=natmourajr" />  </p>
+
+
+[![stargazers](https://img.shields.io/github/stars/natmourajr/github-profile-trophy)](https://github.com/natmourajr/github-profile-trophy/stargazers)
+[![forks](https://img.shields.io/github/forks/natmourajr/github-profile-trophy)](https://github.com/ryo-ma/github-profile-trophy/network/members)
+[![issues](https://img.shields.io/github/issues/natmourajr/github-profile-trophy)](https://github.com/ryo-ma/github-profile-trophy/issues)
+[![license](https://img.shields.io/github/license/natmourajr/github-profile-trophy)](https://github.com/ryo-ma/github-profile-trophy/blob/master/LICENSE)
+
 
 <p align="left"> <a href="https://twitter.com/natmourajr" target="blank"><img src="https://img.shields.io/twitter/follow/natmourajr?logo=twitter&style=for-the-badge" alt="natmourajr" /></a> </p>
 
